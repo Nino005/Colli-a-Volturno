@@ -1,0 +1,23 @@
+COLLI A VOLTURNO 3D – PROTOTIPO
+
+COME AVVIARE
+- Apri index.html con un browser moderno (Chrome, Edge, Firefox o Safari).
+- È necessaria una connessione Internet: il gioco carica Three.js e i dati cartografici OpenStreetMap.
+- Su iPhone: salva la cartella nell'app File e apri index.html con Safari, oppure pubblica la cartella su un hosting statico HTTPS per un avvio più affidabile.
+
+COMANDI
+- WASD o frecce: cammina / guida
+- E oppure pulsante: entra/esci dall'auto
+- Shift: corri
+- Trascina col mouse per ruotare la visuale
+- Su schermo touch: usa le frecce sullo schermo
+
+COSA RAPPRESENTA
+Prototipo 3D che genera strade e sagome/volumi degli edifici dai dati OpenStreetMap presenti nell'area selezionata. Le altezze sono stimate quando OSM non le specifica. Il terreno è al momento pianeggiante e gli interni/facciate non sono ricostruiti.
+
+LIMITI
+Non include immagini Google Street View: non sono scaricabili o riutilizzabili in blocco senza rispettare licenze e condizioni Google. Per facciate fotorealistiche servono fotografie autorizzate o un servizio con licenza/API adeguata.
+
+ATTRIBUZIONE
+Dati cartografici © OpenStreetMap contributors, ODbL.
+https://www.openstreetmap.org/copyright
